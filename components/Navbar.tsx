@@ -39,7 +39,7 @@ export function Navbar() {
             animate={{ height: "auto", opacity: 1 }}
             exit={reduceMotion ? undefined : { height: 0, opacity: 0 }}
             transition={reduceMotion ? { duration: 0 } : undefined}
-            className="container-x overflow-hidden md:hidden"
+            className="container-x absolute inset-x-0 top-full max-h-[calc(100dvh-4rem)] overflow-y-auto border-b border-line bg-bg/95 py-2 shadow-lg backdrop-blur md:hidden"
           >
             {portfolio.nav.map((n) => (
               <li key={n.id}><a href={`#${n.id}`} onClick={() => setOpen(false)} className={`${link(n.id)} my-1 text-base`}>{n.label}</a></li>

@@ -5,7 +5,7 @@ export const portfolio = {
   tagline: "I build responsive web apps with React, Next.js, and Tailwind CSS.",
   location: "Ramnagar, Uttarakhand, India",
   email: "sarthak.kumar2615@gmail.com",
-  resumeUrl: "/public/Sarthak_Chunera_Resume_7983947633.pdf",
+  resumeUrl: "/Sarthak_Chunera_Resume_7983947633.pdf",
   photo: { src: "/images/projects/profile.jpeg", alt: "Portrait of Sarthak Chunera" },
   nav: [
     { id: "work", label: "Work" },
