@@ -5,8 +5,8 @@ export const portfolio = {
   tagline: "I build responsive web apps with React, Next.js, and Tailwind CSS.",
   location: "Ramnagar, Uttarakhand, India",
   email: "sarthak.kumar2615@gmail.com",
-  resumeUrl: "/sarthak-chunera-resume.pdf", // e.g. /files/resume.pdf
-  photo: { src: "", alt: "Portrait of Sarthak Chunera" }, // e.g. /images/me.webp (leave src empty for initials)
+  resumeUrl: "/public/Sarthak_Chunera_Resume_7983947633.pdf",
+  photo: { src: "/images/projects/profile.jpeg", alt: "Portrait of Sarthak Chunera" },
   nav: [
     { id: "work", label: "Work" },
     { id: "about", label: "About" },
@@ -29,8 +29,8 @@ export const portfolio = {
   },
   skills: [
     { title: "Frontend", blurb: "Responsive, accessible interfaces.", items: ["HTML5", "CSS", "JavaScript", "TypeScript", "React.js", "Next.js", "Tailwind CSS"] },
-    { title: "Backend & data", blurb: "Connecting the UI to real data.", items: ["REST API integration", "MySQL", "Authentication", "Role-based access"] },
-    { title: "Tools & support", blurb: "Shipping and keeping things running.", items: ["Git", "GitHub", "VS Code", "ServiceNow", "Incident management"] },
+    { title: "Backend & data", blurb: "Connecting the UI to real data.", items: ["NodeJs","REST API integration", "PostgreSQL", "MySQL", "Authentication", "Role-based access"] },
+    { title: "AI-Tools & support", blurb: "Shipping and keeping things running.", items: ["Git", "GitHub", "VS Code", "Postman", "Chrome Dev","Claude Code", "Cursor", "ServiceNow", "Incident management"] },
   ],
   projects: [
     {
@@ -57,7 +57,7 @@ export const portfolio = {
         { src: "/images/projects/rentaro-host-login.webp", alt: "Rentaro host sign-in form" },
         { src: "/images/projects/rentaro-admin-login.webp", alt: "Rentaro admin portal sign-in form" },
       ],
-      tags: ["React", "TypeScript", "Vite", "Tailwind CSS", "Supabase"],
+      tags: ["React19", "TypeScript", "Vite", "Tailwind CSS","PostgreSQL", "Supabase"],
     },
   ],
   experience: [

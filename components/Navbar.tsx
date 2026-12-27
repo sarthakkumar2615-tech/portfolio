@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, m, useReducedMotion } from "framer-motion";
 import { portfolio } from "@/data/portfolio";
 import { useActiveSection } from "@/hooks/useActiveSection";
 import { ThemeToggle } from "./ThemeToggle";
@@ -9,6 +9,7 @@ const ids = portfolio.nav.map((n) => n.id);
 
 export function Navbar() {
   const active = useActiveSection(ids);
+  const reduceMotion = useReducedMotion();
   const [open, setOpen] = useState(false);
   const link = (id: string) =>
     `block rounded-full px-3 py-1.5 text-sm transition-colors ${active === id ? "bg-fg text-bg" : "text-muted hover:text-fg"}`;
@@ -32,11 +33,18 @@ export function Navbar() {
       </nav>
       <AnimatePresence>
         {open && (
-          <motion.ul id="mobile-menu" initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} className="container-x overflow-hidden md:hidden">
+          <m.ul
+            id="mobile-menu"
+            initial={reduceMotion ? false : { height: 0, opacity: 0 }}
+            animate={{ height: "auto", opacity: 1 }}
+            exit={reduceMotion ? undefined : { height: 0, opacity: 0 }}
+            transition={reduceMotion ? { duration: 0 } : undefined}
+            className="container-x overflow-hidden md:hidden"
+          >
             {portfolio.nav.map((n) => (
               <li key={n.id}><a href={`#${n.id}`} onClick={() => setOpen(false)} className={`${link(n.id)} my-1 text-base`}>{n.label}</a></li>
             ))}
-          </motion.ul>
+          </m.ul>
         )}
       </AnimatePresence>
     </header>
