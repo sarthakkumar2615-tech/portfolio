@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { portfolio as p } from "@/data/portfolio";
+import { ResumeDownload } from "./ResumeDownload";
 
 export function About() {
   const initials = p.name.split(" ").map((w) => w[0]).join("").slice(0, 2);
@@ -16,7 +17,7 @@ export function About() {
         <div>
           <h2 id="about-title" className="font-display text-4xl sm:text-5xl">{p.about.heading}</h2>
           <div className="mt-6 space-y-4 text-lg text-muted">{p.about.paragraphs.map((t) => <p key={t}>{t}</p>)}</div>
-          <a href={p.resumeUrl} className="btn mt-8" download>Download résumé (PDF)</a>
+          <ResumeDownload href={p.resumeUrl} />
         </div>
       </div>
     </section>
